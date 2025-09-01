@@ -1,0 +1,218 @@
+*,html{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    position: fixed;
+    background-color: rgb(44, 42, 42);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    z-index: 1;
+
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color:rgb(203, 133, 27)  ;
+     padding-bottom: 5px;
+    text-decoration: underline;
+}
+
+.home img{
+    width: 100%;
+    heigt: 100vh;
+    object-fit: cover;
+    position: relative;
+}
+
+.intro{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-size: 30px;
+    font-family:'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+
+}
+.read{
+    color: black;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+    border: 1px solid black;
+    width: 180px;
+    height: 60px;
+    position: absolute;
+    right: 35%;
+    margin-top: 20px;
+    transition: all 0.9 ease;
+
+}
+.read a{
+    color: black;
+    text-decoration: none;
+   display: flex;
+   width: 100%;
+   height: 100%;
+   font-size: 20px;
+   justify-content: center;
+   align-items: center;
+     transition: all 0.3s ease;
+   
+
+   
+}
+.read:hover{
+    background-color: black;
+    color: white;
+  transform: scale(1.05);
+}
+.read a:hover{
+    color: white;
+}
+.textroom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    font-size: 25px;
+}
+
+.info{
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    width: 100%;
+    height: 100vh;
+
+
+    
+}
+.card{
+   
+    
+    position: relative;
+    width: 400px;
+    margin-top: 20px;
+}
+.card img{
+    width: 100%;
+    height: 300px;
+    
+    
+}
+.spesifikasi{
+    position: absolute;
+    bottom: 88px;
+    left: 30px;
+    visibility: hidden;
+
+}
+
+.spesifikasi:hover{
+    visibility: visible;
+}
+
+.desk h2{
+    margin-bottom: 10px;
+}
+.desk p{
+    color: rgb(44, 41, 41);
+}
+
+.hook{
+    position: absolute;
+    bottom: 5%;
+    text-align: center;
+    font-size: 12px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    max-width: 80%;
+    color: rgb(70, 65, 65);
+}
+
+
+
+
+.booking{
+      display: flex;
+      flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    background-color: rgb(71, 75, 75);
+    flex-direction: column;
+    padding: 10px;
+    position: relative;
+    max-width: 800px;
+    width: 900px;
+    height: 500px;
+    border-radius: 10px;
+    margin: 40px;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.5);
+    color: white;
+    font-weight: 400;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.booking h4{
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+form .input-box{
+    width: 100%;
+    margin-top:20px ;
+}
+
+form .input-box input{
+    position: relative;
+    height: 50px;
+    width: 100%;
+    border: 2px solid rgb(203, 133, 27) ;
+    outline: none;
+}
+form .column{
+    display: flex;
+    column-gap: 15px;
+    position: absolute;
+    right: 10%;
+    top: 7%;
+}
+.input-area{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    position: absolute;
+    top: 28%;
+    right: 8%;
+}
+textarea {
+    outline: none;
+    resize: none;
+    width: 400px;
+    border: 2px solid rgb(203, 133, 27);
+}
+select{
+    border: 2px solid rgb(203, 133, 27);
+
+}
+
